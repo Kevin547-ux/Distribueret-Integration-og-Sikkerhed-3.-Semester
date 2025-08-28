@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Distribueret-Integration-og-Sikkerhed-3.-Semester.iml" filepath="$PROJECT_DIR$/.idea/Distribueret-Integration-og-Sikkerhed-3.-Semester.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lektion 2_DelingAfTraade/Lektion 2_DelingAfTraade.iml" filepath="$PROJECT_DIR$/Lektion 2_DelingAfTraade/Lektion 2_DelingAfTraade.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lektion 3_Lagdeing/Lektion 3_Lagdeing.iml" filepath="$PROJECT_DIR$/Lektion 3_Lagdeing/Lektion 3_Lagdeing.iml" />
+    </modules>
+  </component>
+</project>
